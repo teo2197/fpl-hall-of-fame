@@ -34,6 +34,17 @@
       "winner": "Kylie Schembri",
       "points": 295,
       "prize_eur": 40
+    },
+    {
+      "label": "November 2026",
+      "gameweeks": [
+        10,
+        11,
+        12
+      ],
+      "winner": "Michael Tonna",
+      "points": 175,
+      "prize_eur": 40
     }
   ]
 }

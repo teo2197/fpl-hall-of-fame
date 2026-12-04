@@ -1,0 +1,11 @@
+November 2026: GW10-GW12 (3 gameweeks)
+
+Top 5:
+   175  Michael Tonna  [64, 42, 69]
+   172  Gaetano Gesualdi  [70, 37, 65]
+   164  Daniel Erber  [72, 40, 52]
+   164  Kylie Schembri  [58, 41, 65]
+   162  Sean Abela  [67, 39, 56]
+
+WINNER: Michael Tonna with 175 pts (+3 on Gaetano Gesualdi)
+Recorded in monthly_winners.json (prize 40 EUR). Not committed or pushed.
